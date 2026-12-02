@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="退货计时管家：纯离线的网购退货、退款、保修期提醒工具。">
+<title>退货计时管家 · 支持中心</title>
+<style>
+  :root { --bg:#f5f8f7; --card:#fff; --text:#1d2b2b; --muted:#5d6b6b; --line:#dce5e4; --accent:#17666b; --soft:#e6f2f1; --warn:#8a5a12; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif; line-height:1.75; }
+  a { color:var(--accent); text-decoration:none; } a:hover { text-decoration:underline; }
+  .wrap { max-width:860px; margin:0 auto; padding:34px 22px 60px; }
+  .hero { display:flex; gap:20px; align-items:center; padding:26px; background:var(--card); border:1px solid var(--line); border-radius:20px; }
+  .icon { width:88px; height:88px; border-radius:20px; box-shadow:0 8px 24px rgba(23,102,107,.16); }
+  h1 { font-size:30px; line-height:1.25; margin:0 0 6px; letter-spacing:-.02em; }
+  .sub { color:var(--muted); margin:0; }
+  .grid { display:grid; grid-template-columns:1fr 1fr; gap:12px; margin:18px 0; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:18px; }
+  .card h2 { font-size:17px; margin:0 0 6px; }
+  .card p { margin:0; color:var(--muted); font-size:14px; }
+  .links { display:flex; flex-wrap:wrap; gap:10px; margin-top:18px; }
+  .btn { display:inline-block; padding:10px 16px; border-radius:999px; background:var(--accent); color:#fff; font-size:14px; font-weight:600; }
+  .btn.alt { background:var(--soft); color:var(--accent); }
+  .note { background:#fdf3e2; border:1px solid #f0dfc0; color:var(--warn); border-radius:14px; padding:14px 16px; font-size:14px; margin:18px 0; }
+  h3 { margin:28px 0 10px; font-size:18px; }
+  .faq { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:4px 18px; }
+  details { border-bottom:1px solid var(--line); padding:14px 0; }
+  details:last-child { border-bottom:0; }
+  summary { cursor:pointer; font-weight:600; }
+  .muted { color:var(--muted); font-size:14px; }
+  footer { margin-top:34px; color:var(--muted); font-size:13px; text-align:center; }
+  @media (max-width:620px) { .grid { grid-template-columns:1fr; } .hero { align-items:flex-start; } .icon { width:68px; height:68px; } h1 { font-size:25px; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <section class="hero">
+    <img class="icon" src="assets/app-icon.png" alt="退货计时管家图标">
+    <div>
+      <h1>退货计时管家</h1>
+      <p class="sub">纯离线的网购退货、退款、保修期提醒工具。</p>
+      <p class="sub">不联网 · 不收集数据 · 无账号 · 无广告 · 无内购</p>
+    </div>
+  </section>
+
+  <div class="grid">
+    <div class="card"><h2>截图识别</h2><p>从相册选择或拍摄订单截图，在本机识别商品、金额、购买与签收日期。</p></div>
+    <div class="card"><h2>退货倒计时</h2><p>签收次日 0 点为第 1 天；绿 / 橙 / 红提示紧迫程度。</p></div>
+    <div class="card"><h2>未签收与 7 天处理</h2><p>只填购买时间也能先记；需要退货后 7 天内处理，单号可选。</p></div>
+    <div class="card"><h2>提醒与备份</h2><p>本地通知；21:00–08:00 免打扰；整机备份与换机迁移。</p></div>
+  </div>
+
+  <div class="links">
+    <a class="btn" href="support.html">技术支持与常见问题</a>
+    <a class="btn alt" href="privacy.html">隐私政策</a>
+  </div>
+
+  <div class="note">本工具只提供计时与提醒，不代表商品一定支持无理由退货，也不构成对任何购物平台售后规则的承诺。具体规则以购物平台与商品说明为准。</div>
+
+  <h3>常见问题</h3>
+  <div class="faq">
+    <details open><summary>为什么截图里没有签收日期？</summary><p class="muted">购买截图通常只有下单时间。若订单详情/物流详情里没有“签收时间”或“确认收货时间”，应用无法生成签收日期；请在复核页选择“已签收”并手动填写实际签收日期，或先保存为“未签收”。</p></details>
+    <details><summary>价格为什么不是划线价？</summary><p class="muted">应用优先识别实付款/总付款；没有总付款时按当前单价 × 数量计算，并排除划线原价。识别不准时可在复核页直接修改。</p></details>
+    <details><summary>需要退货后必须上传单号吗？</summary><p class="muted">不需要。点“已寄出”后可直接选择“未记录单号，已确认寄出”；有单号时再补填。7 天提醒是处理期限，不是强制上传。</p></details>
+    <details><summary>为什么晚上没有通知？</summary><p class="muted">21:00–08:00 为免打扰时段。落在该时段的提醒会提前到 20:59 或延后到 08:00；应用内仍会显示待处理事项。</p></details>
+    <details><summary>应用是否联网或收集数据？</summary><p class="muted">不联网、不收集、无账号、无广告、无第三方 SDK。订单和附件只保存在本机，卸载即清除；可导出 .rtbackup 备份。</p></details>
+  </div>
+
+  <h3>联系我们</h3>
+  <p class="muted">支持邮箱：<a href="mailto:593891991@qq.com">593891991@qq.com</a><br>开发者：张孝<br>适用系统：iOS 17.0 或更高版本（仅 iPhone）</p>
+
+  <footer>© 2026 张孝 · 退货计时管家<br><a href="privacy.html">隐私政策</a> · <a href="support.html">技术支持</a></footer>
+</div>
+</body>
+</html>

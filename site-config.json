@@ -1,0 +1,11 @@
+{
+  "appName": "退货计时管家",
+  "bundleId": "com.zhangxiao.returntimer",
+  "supportEmail": "593891991@qq.com",
+  "developer": "张孝",
+  "effectiveDate": "2026-12-02",
+  "baseUrl": "https://coalzhang-dev.github.io/returntimer",
+  "privacyPath": "/privacy.html",
+  "supportPath": "/support.html",
+  "repoName": "returntimer"
+}
